@@ -8,3 +8,5 @@ L'objectif du projet DEMOCRATIE est de permettre :
 # Modèle conceptuel de données
 
 ![nomnoml](https://github.com/user-attachments/assets/3ab4ad90-5e3b-40fa-88a4-3eeade510209)
+ 
+`print()`
